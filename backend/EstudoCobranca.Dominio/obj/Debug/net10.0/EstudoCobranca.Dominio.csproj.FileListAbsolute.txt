@@ -1,0 +1,12 @@
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.Dominio\bin\Debug\net10.0\EstudoCobranca.Dominio.deps.json
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.Dominio\bin\Debug\net10.0\EstudoCobranca.Dominio.dll
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.Dominio\bin\Debug\net10.0\EstudoCobranca.Dominio.pdb
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.Dominio\obj\Debug\net10.0\EstudoCobranca.Dominio.GeneratedMSBuildEditorConfig.editorconfig
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.Dominio\obj\Debug\net10.0\EstudoCobranca.Dominio.AssemblyInfoInputs.cache
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.Dominio\obj\Debug\net10.0\EstudoCobranca.Dominio.AssemblyInfo.cs
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.Dominio\obj\Debug\net10.0\EstudoCobranca.Dominio.csproj.CoreCompileInputs.cache
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.Dominio\obj\Debug\net10.0\EstudoCobranca.Dominio.sourcelink.json
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.Dominio\obj\Debug\net10.0\EstudoCobranca.Dominio.dll
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.Dominio\obj\Debug\net10.0\refint\EstudoCobranca.Dominio.dll
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.Dominio\obj\Debug\net10.0\EstudoCobranca.Dominio.pdb
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.Dominio\obj\Debug\net10.0\ref\EstudoCobranca.Dominio.dll

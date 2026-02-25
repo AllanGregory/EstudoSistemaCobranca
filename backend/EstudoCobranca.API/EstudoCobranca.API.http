@@ -1,0 +1,6 @@
+@EstudoCobranca.API_HostAddress = http://localhost:5145
+
+GET {{EstudoCobranca.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,12 @@
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.Infraestrutura\bin\Debug\net10.0\EstudoCobranca.Infraestrutura.deps.json
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.Infraestrutura\bin\Debug\net10.0\EstudoCobranca.Infraestrutura.dll
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.Infraestrutura\bin\Debug\net10.0\EstudoCobranca.Infraestrutura.pdb
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.Infraestrutura\obj\Debug\net10.0\EstudoCobranca.Infraestrutura.GeneratedMSBuildEditorConfig.editorconfig
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.Infraestrutura\obj\Debug\net10.0\EstudoCobranca.Infraestrutura.AssemblyInfoInputs.cache
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.Infraestrutura\obj\Debug\net10.0\EstudoCobranca.Infraestrutura.AssemblyInfo.cs
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.Infraestrutura\obj\Debug\net10.0\EstudoCobranca.Infraestrutura.csproj.CoreCompileInputs.cache
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.Infraestrutura\obj\Debug\net10.0\EstudoCobranca.Infraestrutura.sourcelink.json
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.Infraestrutura\obj\Debug\net10.0\EstudoCobranca.Infraestrutura.dll
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.Infraestrutura\obj\Debug\net10.0\refint\EstudoCobranca.Infraestrutura.dll
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.Infraestrutura\obj\Debug\net10.0\EstudoCobranca.Infraestrutura.pdb
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.Infraestrutura\obj\Debug\net10.0\ref\EstudoCobranca.Infraestrutura.dll
