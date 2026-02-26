@@ -1,4 +1,7 @@
-﻿namespace EstudoCobranca.Tests;
+﻿using EstudoCobranca.Dominio.Modelos;
+using EstudoCobranca.Dominio.Servicos;
+
+namespace EstudoCobranca.Tests;
 
 public class CalculadoraDeDividaTests
 {

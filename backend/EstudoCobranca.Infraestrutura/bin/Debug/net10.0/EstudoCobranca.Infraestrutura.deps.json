@@ -7,14 +7,30 @@
   "targets": {
     ".NETCoreApp,Version=v10.0": {
       "EstudoCobranca.Infraestrutura/1.0.0": {
+        "dependencies": {
+          "EstudoCobranca.Dominio": "1.0.0"
+        },
         "runtime": {
           "EstudoCobranca.Infraestrutura.dll": {}
+        }
+      },
+      "EstudoCobranca.Dominio/1.0.0": {
+        "runtime": {
+          "EstudoCobranca.Dominio.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
         }
       }
     }
   },
   "libraries": {
     "EstudoCobranca.Infraestrutura/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "EstudoCobranca.Dominio/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

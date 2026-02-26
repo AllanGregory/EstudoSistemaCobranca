@@ -1,3 +1,7 @@
+using EstudoCobranca.Dominio.Modelos;
+
+namespace EstudoCobranca.Dominio.Servicos;
+
 public class CalculadoraDeDivida
 {
     public DetalheDivida Calcular(Divida divida)

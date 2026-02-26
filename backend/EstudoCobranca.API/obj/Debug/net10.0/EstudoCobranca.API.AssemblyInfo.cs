@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EstudoCobranca.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+38f6f9208db82812cea7d95b28fafbd66bbe0645")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6de24aeba8ee3781c4ff6065edd72c092c3ae3ea")]
 [assembly: System.Reflection.AssemblyProductAttribute("EstudoCobranca.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EstudoCobranca.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

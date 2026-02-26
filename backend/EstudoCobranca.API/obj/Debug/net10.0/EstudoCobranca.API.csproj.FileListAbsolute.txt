@@ -6,8 +6,16 @@ C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.API\bin\Debug\net10.0\EstudoCo
 C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.API\bin\Debug\net10.0\EstudoCobranca.API.runtimeconfig.json
 C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.API\bin\Debug\net10.0\EstudoCobranca.API.dll
 C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.API\bin\Debug\net10.0\EstudoCobranca.API.pdb
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.API\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
 C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.API\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.API\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.API\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.API\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.API\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.API\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.API\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
 C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.API\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.API\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
 C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.API\bin\Debug\net10.0\EstudoCobranca.Dominio.dll
 C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.API\bin\Debug\net10.0\EstudoCobranca.Infraestrutura.dll
 C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.API\bin\Debug\net10.0\EstudoCobranca.Dominio.pdb
@@ -36,6 +44,3 @@ C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.API\obj\Debug\net10.0\refint\E
 C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.API\obj\Debug\net10.0\EstudoCobranca.API.pdb
 C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.API\obj\Debug\net10.0\EstudoCobranca.API.genruntimeconfig.cache
 C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.API\obj\Debug\net10.0\ref\EstudoCobranca.API.dll
-C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.API\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
-C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.API\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
-C:\ESTUDOS\SistemaCobranca\backend\EstudoCobranca.API\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
